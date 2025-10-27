@@ -6,9 +6,11 @@
 
 
 <p align="center">
-  <h4> Machine Learning Engineer | Data Scientist | Full Stack Developer </h4>
+  <h4> Machine Learning Engineer | Data Scientist | Full Stack Developer | AWS AI Certified | Azure AI Certified </h4>
   
    </p>
+
+   
 
 ## About Me:
 
